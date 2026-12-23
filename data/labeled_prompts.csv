@@ -1,0 +1,151 @@
+prompt,label
+"What is the capital of France?",simple
+"Who wrote Pride and Prejudice?",simple
+"How many days are in a leap year?",simple
+"What is 12 times 8?",simple
+"Translate ""good morning"" into Spanish.",simple
+"What year did the Berlin Wall fall?",simple
+"Define the word ""ephemeral"".",simple
+"What is the boiling point of water in Fahrenheit?",simple
+"Who painted the Mona Lisa?",simple
+"What does HTTP stand for?",simple
+"Convert 5 kilometers to miles.",simple
+"What is the largest planet in our solar system?",simple
+"Give me a synonym for ""happy"".",simple
+"What time zone is Tokyo in?",simple
+"How many continents are there?",simple
+"What is the chemical symbol for gold?",simple
+"Spell ""necessary"" backwards.",simple
+"Is a tomato a fruit or a vegetable?",simple
+"What is the square root of 144?",simple
+"Who is the author of 1984?",simple
+"What language is spoken in Brazil?",simple
+"How many ounces are in a pound?",simple
+"What is the freezing point of water in Celsius?",simple
+"Name three primary colors.",simple
+"What is the plural of ""mouse""?",simple
+"What does CPU stand for?",simple
+"When is Christmas Day?",simple
+"What is the tallest mountain in the world?",simple
+"Say hello in French.",simple
+"What is 15% of 200?",simple
+"Which ocean is the largest?",simple
+"How many legs does a spider have?",simple
+"What is the opposite of ""ancient""?",simple
+"What currency is used in Japan?",simple
+"Who discovered penicillin?",simple
+"What is the capital of Australia?",simple
+"How many minutes are in three hours?",simple
+"What is the main ingredient in guacamole?",simple
+"Thanks, that was helpful!",simple
+"What is the speed of light, roughly?",simple
+"Which planet is known as the Red Planet?",simple
+"What is the file extension for a Python script?",simple
+"What is a noun?",simple
+"What's the weather usually like in the Sahara?",simple
+"How many sides does a hexagon have?",simple
+"What is 7 plus 6?",simple
+"Who was the first person to walk on the moon?",simple
+"What does ""RSVP"" mean?",simple
+"Round 3.14159 to two decimal places.",simple
+"What color do you get by mixing blue and yellow?",simple
+"Rewrite this sentence to sound more professional: ""hey, can u send me the report asap?""",medium
+"Summarize the main causes of World War I in a short paragraph.",medium
+"Write a Python function that checks whether a string is a palindrome.",medium
+"Explain how a hash table works.",medium
+"Draft a polite email declining a meeting invitation for Friday.",medium
+"What is the difference between TCP and UDP?",medium
+"Write a SQL query that returns the ten most recent orders from an orders table.",medium
+"Explain photosynthesis in simple terms for a 10-year-old.",medium
+"Give me five ideas for a team-building activity for remote workers.",medium
+"Convert this JavaScript arrow function to a regular function: const add = (a, b) => a + b;",medium
+"Explain what a REST API is and give an example endpoint.",medium
+"Write a haiku about autumn leaves.",medium
+"Rewrite the following paragraph in plain English: ""Pursuant to the aforementioned agreement, the party of the first part shall remit payment forthwith.""",medium
+"What are the pros and cons of working from home?",medium
+"Write a bash command to find all .log files larger than 10MB.",medium
+"How does compound interest work? Give a short example.",medium
+"Explain the difference between let, const and var in JavaScript.",medium
+"Create a regular expression that matches a US ZIP code.",medium
+"Summarize the plot of Romeo and Juliet in three sentences.",medium
+"Write a short product description for a stainless steel water bottle.",medium
+"What is the difference between a list and a tuple in Python?",medium
+"Explain what Docker containers are used for.",medium
+"Write a cover letter opening paragraph for a junior data analyst role.",medium
+"Fix the bug in this code: for i in range(10) print(i)",medium
+"Explain what inflation is and why central banks raise interest rates.",medium
+"Give me a 3-day itinerary outline for a trip to Rome.",medium
+"What is Big O notation? Explain with an example.",medium
+"Write a Python function to count the words in a text file.",medium
+"Explain the difference between affect and effect with examples.",medium
+"Rewrite this text as a bulleted list: We need milk, eggs, bread, and coffee, and also call the plumber.",medium
+"How do vaccines train the immune system?",medium
+"Write a JavaScript function that debounces another function.",medium
+"What are the main features of the Renaissance period?",medium
+"Explain what a git rebase does compared to a merge.",medium
+"Suggest a name and tagline for a neighborhood bakery.",medium
+"Calculate the monthly payment on a $20,000 loan at 5% annual interest over 4 years.",medium
+"Explain what an API rate limit is and how clients should handle it.",medium
+"Write a limerick about a cat who loves coffee.",medium
+"Translate this paragraph into formal German: ""We are pleased to confirm your reservation for two nights.""",medium
+"What causes the seasons on Earth?",medium
+"Write a CSS rule that centers a div horizontally and vertically.",medium
+"Explain the concept of supply and demand with an everyday example.",medium
+"Give me a checklist for preparing for a job interview.",medium
+"What is the difference between machine learning and deep learning?",medium
+"Write a unit test in pytest for a function that adds two numbers.",medium
+"Summarize the key points of this note: The meeting moved to 3pm. Bring the Q3 numbers. Sarah will present the roadmap.",medium
+"Explain how HTTPS keeps data secure.",medium
+"Write a short motivational message for a team that missed a deadline.",medium
+"What is a closure in JavaScript? Show a small example.",medium
+"Explain the rules of chess castling.",medium
+"Design a scalable URL shortener service. Describe the architecture, data model, how you would handle 10,000 writes per second, caching, and the trade-offs of each choice.",complex
+"Prove that the square root of 2 is irrational, then explain step by step why the proof by contradiction works.",complex
+"Write a Python implementation of an LRU cache with O(1) get and put, explain the data structures you chose, and include unit tests.",complex
+"Analyze the economic impact of raising the minimum wage, considering employment effects, inflation, small businesses, and regional differences. Compare at least two competing economic theories.",complex
+"Two trains start 300 miles apart and travel toward each other at 60 mph and 40 mph. First determine when they meet, then calculate the distance each has traveled, and finally explain how the answer changes if the slower train departs 30 minutes late.",complex
+"Compare microservices and monolithic architectures for a startup with five engineers. Evaluate deployment complexity, team velocity, cost, and failure modes, and recommend an approach with justification.",complex
+"Write a detailed migration plan to move a PostgreSQL database with 2TB of data to a new cloud region with less than five minutes of downtime. Include steps, rollback strategy and risks.",complex
+"Solve the integral of x^2 * e^x dx using integration by parts, show every step, and verify the result by differentiation.",complex
+"Implement Dijkstra's algorithm in Java for a weighted graph, explain its time complexity, and describe how you would modify it to handle negative edge weights.",complex
+"Critically evaluate the arguments for and against universal basic income, using evidence from pilot programs, and propose a policy design that addresses the main objections.",complex
+"Build a REST API in FastAPI with JWT authentication, role-based access control, and a PostgreSQL backend. Provide the project structure, key code files, and explain security considerations.",complex
+"Explain the CAP theorem, then analyze how Cassandra, MongoDB and PostgreSQL each handle consistency and availability during a network partition, with concrete scenarios.",complex
+"Given a dataset of customer transactions, outline a complete pipeline to detect fraud: feature engineering, model selection, handling class imbalance, evaluation metrics, and deployment monitoring. Justify each step.",complex
+"Write a multi-threaded web crawler in Go that respects robots.txt, limits concurrency per domain, and deduplicates URLs. Explain how you would test it.",complex
+"First, summarize the causes of the 2008 financial crisis. Then analyze the role of credit default swaps. Finally, evaluate whether the regulatory reforms that followed were sufficient.",complex
+"A company has three warehouses and five stores with different demand and shipping costs. Formulate this as a linear programming problem, explain the constraints, and describe how to solve it with the simplex method.",complex
+"Refactor this legacy codebase description into a clean architecture: a 5,000-line PHP file handles routing, database queries, HTML rendering and email. Propose modules, interfaces, a step-by-step refactoring plan, and how to avoid regressions.",complex
+"Derive the formula for the variance of a binomial distribution, then explain how it relates to the normal approximation and when that approximation breaks down.",complex
+"Design a database schema for a multi-tenant SaaS project management tool, including tasks, comments, permissions and audit logs. Discuss indexing strategy and tenant isolation trade-offs.",complex
+"Explain how transformers work in deep learning, covering self-attention, positional encoding, multi-head attention and why they replaced RNNs. Include the key equations.",complex
+"Plan a 12-week study curriculum to go from beginner to job-ready in data engineering, with weekly goals, projects, and how to measure progress.",complex
+"Write a compiler front end in Python for a small arithmetic language: tokenizer, recursive descent parser, and AST evaluator. Explain the grammar and handle operator precedence and errors.",complex
+"Analyze the ethical implications of using facial recognition in public spaces, weighing privacy, security, bias and consent, and recommend governance safeguards.",complex
+"You have 12 coins, one of which is counterfeit and either heavier or lighter. Using a balance scale only three times, explain step by step how to find the counterfeit coin and whether it is heavier or lighter.",complex
+"Debug this issue: our Node.js service's memory grows steadily until it crashes every 6 hours under load. Walk through a systematic investigation plan, likely causes, tools to use, and how to verify the fix.",complex
+"Compare the effectiveness of three different strategies for reducing customer churn in a subscription business, using cohort analysis, and explain how you would design an A/B test to validate the best one.",complex
+"Write a detailed technical design document for a real-time collaborative text editor, including conflict resolution with CRDTs or operational transforms, networking, and persistence.",complex
+"Calculate the expected value and variance of the sum of two fair dice, then generalize to n dice and prove your result by induction.",complex
+"Evaluate the trade-offs between server-side rendering, static site generation and client-side rendering for an e-commerce site with 100,000 products, considering SEO, performance and cost.",complex
+"Explain step by step how public-key cryptography enables TLS handshakes, including key exchange, certificate validation, and how forward secrecy is achieved.",complex
+"Write a Kubernetes deployment strategy for a stateful service with zero-downtime upgrades, including manifests for StatefulSet, PodDisruptionBudget and readiness probes, and explain failure handling.",complex
+"Analyze the themes of power and corruption in Macbeth and Animal Farm, compare how each author develops them, and argue which work presents the more convincing view.",complex
+"Given the function f(x) = x^3 - 6x^2 + 9x + 1, find all critical points, determine their nature using the second derivative, sketch the behavior, and find the global extrema on [0, 5].",complex
+"Develop a go-to-market strategy for a B2B analytics product entering a crowded market: segment the customers, define positioning, pricing tiers, channels, and a 6-month execution plan with metrics.",complex
+"Implement a rate limiter using the token bucket algorithm in Python that works across multiple server instances using Redis, and discuss race conditions and how to avoid them.",complex
+"Explain why the Monty Hall problem's answer is counterintuitive, prove it using conditional probability, and then generalize to n doors with the host opening k doors.",complex
+"Assess the risks and benefits of adopting a four-day work week for a 200-person software company, including productivity, hiring, client coverage and legal considerations, and recommend a pilot design.",complex
+"Write a SQL query that computes each customer's 30-day rolling revenue, rank customers within each region, and explain how to optimize the query for a table with 500 million rows.",complex
+"Outline a research methodology to study the effect of social media use on teenage sleep quality, including study design, sampling, confounders, measurement instruments and statistical analysis.",complex
+"Explain the differences between processes and threads, then analyze how Python's GIL affects CPU-bound and I/O-bound workloads, and recommend concurrency approaches for each with code examples.",complex
+"Design an event-driven order processing system using Kafka. Cover topic design, exactly-once semantics, idempotent consumers, retries, dead-letter queues and monitoring.",complex
+"Estimate how many piano tuners work in Chicago using a Fermi estimation. Show each assumption, calculate step by step, and discuss how sensitive the result is to each assumption.",complex
+"Compare gradient descent, stochastic gradient descent and Adam optimization, derive the update rules, and explain when each converges faster or fails.",complex
+"Write a threat model for a mobile banking app using STRIDE, list the main threats per component, and propose mitigations with priorities.",complex
+"Reconcile these conflicting requirements: marketing wants daily feature releases, compliance needs full audit trails and approvals, and engineering has a small QA team. Propose a release process and justify the trade-offs.",complex
+"Build a recommendation system for an online bookstore: compare collaborative filtering and content-based approaches, handle cold start, and describe offline and online evaluation.",complex
+"Analyze this argument for logical fallacies and rewrite it into a sound argument: ""Since every successful company uses social media, if we use social media more we will become successful, and anyone who disagrees just doesn't understand marketing.""",complex
+"Explain step by step how to calculate the present value of a 10-year bond with a 5% coupon when market rates are 6%, then explain duration and how the price changes if rates rise by 1%.",complex
+"Write a React component with TypeScript for an accessible, sortable, paginated data table, explain the state management choices, and list the accessibility considerations.",complex
+"Walk through how you would diagnose and fix intermittent failures in a CI pipeline where tests pass locally but fail randomly in CI, covering flaky tests, shared state, timing and environment differences.",complex

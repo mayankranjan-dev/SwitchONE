@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SwitchOne routes each prompt to the cheapest model tier that should handle it.">
+  <title>SwitchOne</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script type="module" src="/static/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/overview" aria-label="SwitchOne overview">
+      <img class="brand-mark" src="/static/favicon.svg" alt="" width="22" height="22">
+      <span class="brand-name">SwitchOne</span>
+      <span class="version-tag mono" id="version-tag">v1.1.0</span>
+    </a>
+    <div class="topbar-spacer"></div>
+    <div class="health" id="health" role="status" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span><span class="health-text">Checking</span>
+    </div>
+    <button class="btn btn-primary" id="run-traffic" type="button">
+      <span class="ms" data-fb="&#9656;" aria-hidden="true">play_arrow</span><span class="btn-label">Run sample traffic</span>
+    </button>
+  </header>
+
+  <nav class="sidebar" aria-label="Main navigation">
+    <div class="nav-group">
+      <div class="nav-label">Monitor</div>
+      <a class="nav-item" href="#/overview" data-view="overview">
+        <span class="ms" data-fb="OV" aria-hidden="true">space_dashboard</span><span class="nav-text">Overview</span>
+      </a>
+      <a class="nav-item" href="#/logs" data-view="logs">
+        <span class="ms" data-fb="LG" aria-hidden="true">list_alt</span><span class="nav-text">Request log</span>
+      </a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-label">Build</div>
+      <a class="nav-item" href="#/playground" data-view="playground">
+        <span class="ms" data-fb="PG" aria-hidden="true">terminal</span><span class="nav-text">Playground</span>
+      </a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-label">Configure</div>
+      <a class="nav-item" href="#/settings" data-view="settings">
+        <span class="ms" data-fb="ST" aria-hidden="true">tune</span><span class="nav-text">Providers &amp; settings</span>
+      </a>
+    </div>
+    <div class="status-box" aria-label="Provider status">
+      <div class="nav-label">Provider status</div>
+      <ul class="status-list" id="status-providers"><li class="muted small">Loading</li></ul>
+      <div class="status-row"><span class="muted">p95 latency, 24h</span><span class="mono" id="status-p95">&mdash;</span></div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div class="control-strip">
+      <h1 id="view-title">Overview</h1>
+      <span class="chip" id="mode-chip">Loading</span>
+      <div class="spacer"></div>
+      <div class="segmented" role="radiogroup" aria-label="Time range" id="range-control">
+        <button type="button" role="radio" data-range="24h" aria-checked="true">24h</button>
+        <button type="button" role="radio" data-range="7d" aria-checked="false">7d</button>
+        <button type="button" role="radio" data-range="30d" aria-checked="false">30d</button>
+      </div>
+      <a class="btn" id="export-csv" href="/logs/export?range=24h" download>
+        <span class="ms" data-fb="&#8595;" aria-hidden="true">download</span><span class="btn-label">Export CSV</span>
+      </a>
+    </div>
+    <div id="view-root" class="view-root" aria-live="polite"></div>
+  </main>
+
+  <footer class="notice-strip" id="notices" aria-label="Notices"></footer>
+  <div id="drawer-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">SwitchOne's dashboard needs JavaScript. The JSON API works without it.</p></noscript>
+</body>
+</html>

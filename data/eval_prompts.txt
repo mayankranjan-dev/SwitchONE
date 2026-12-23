@@ -1,0 +1,50 @@
+What is the capital of Italy?
+How many days are in a week?
+Who wrote The Odyssey?
+What is 25 plus 17?
+What is the chemical symbol for iron?
+Translate "cat" into French.
+What does DNA stand for?
+How many centimeters are in a meter?
+Which planet is closest to the sun?
+What is the smallest prime number?
+Who painted The Starry Night?
+What is 10% of 90?
+What is the opposite of "cold"?
+How many players are on a soccer team on the field?
+What is the capital of Japan?
+What gas do plants absorb from the air?
+What is 6 times 9?
+Rewrite this sentence to be more concise: "In my personal opinion, I think that we should probably consider meeting again at some point next week."
+Write a Python function that returns the largest number in a list.
+Explain the difference between weather and climate.
+Draft a short email asking a manager for a day off next Monday.
+Explain what an index is in a database and why it speeds up queries.
+Write a JavaScript function that capitalizes the first letter of each word.
+Summarize the water cycle in four sentences.
+What are three advantages of electric cars over gasoline cars?
+Explain what a VPN does in plain language.
+Write a SQL query that finds the average salary per department.
+Explain the difference between a virus and a bacterium.
+Give me five questions to ask at the end of a job interview.
+Explain what version control is and why teams use it.
+Write a short apology message to a customer whose order arrived late.
+Explain how a binary search works.
+What is the difference between stocks and bonds?
+Design a notification system that sends email, SMS and push messages to 10 million users, covering queueing, retries, rate limits, user preferences and monitoring, and explain the trade-offs.
+Prove that the sum of the first n odd numbers equals n squared, using induction, and explain each step.
+Write a Python implementation of a trie supporting insert, search and prefix listing, analyze its complexity, and include tests.
+Analyze the causes of the fall of the Western Roman Empire, weighing economic, military and political factors, and explain which historians emphasize each.
+Compare REST, GraphQL and gRPC for a mobile app backend, evaluate performance, tooling, caching and team experience, and recommend one.
+First explain how garbage collection works in Java, then compare generational and concurrent collectors, and finally recommend tuning steps for a latency-sensitive service.
+A store sells a product at $50 with 1,000 monthly sales; each $5 price increase loses 60 sales. Find the price that maximizes revenue, show the calculation step by step, and discuss the assumptions.
+Design a data pipeline that ingests clickstream events, deduplicates them, computes hourly aggregates and serves dashboards, including technology choices and failure handling.
+Evaluate the arguments for and against nuclear power as a climate solution, considering cost, safety, waste and deployment speed, and give a reasoned conclusion.
+Write a step-by-step plan to migrate a monolithic Django app to microservices without downtime, including how to split the database and handle shared authentication.
+Explain how Bayesian inference differs from frequentist statistics, derive Bayes' theorem, and work through a medical test example with base rates.
+Implement merge sort in Rust, explain its stability and memory use, and compare it with quicksort for large datasets.
+Analyze the trade-offs between strong and eventual consistency for a global shopping cart service, with concrete failure scenarios.
+Create a detailed onboarding plan for a new engineering manager joining a team of eight, covering the first 90 days, stakeholder mapping and success metrics.
+Explain step by step how a neural network learns with backpropagation, derive the gradient for a single hidden layer, and discuss vanishing gradients.
+Assess the security risks of allowing users to upload files to a web app, and design a safe upload pipeline with validation, scanning, storage and serving rules.
+Write a short product tagline for a reusable coffee cup.

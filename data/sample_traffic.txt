@@ -1,0 +1,40 @@
+What is the capital of Canada?
+How many hours are in a week?
+Who invented the telephone?
+What is 9 times 7?
+Translate "thank you" into Italian.
+What does NASA stand for?
+Give me an antonym for "generous".
+What is the largest desert in the world?
+How many bytes are in a kilobyte?
+Which element has the symbol O?
+What is 20% of 150?
+Who wrote Hamlet?
+What's the plural of "cactus"?
+Convert 100 degrees Fahrenheit to Celsius.
+Rewrite this to sound friendlier: "Your request has been denied."
+Write a Python function that returns the factorial of a number.
+Explain what a load balancer does.
+Summarize the benefits of regular exercise in a short paragraph.
+Write a SQL query to count users who signed up in the last 7 days.
+Explain the difference between RAM and storage.
+Draft a short thank-you note to a colleague who helped with a project.
+What is the difference between HTTP GET and POST?
+Write a JavaScript function that removes duplicates from an array.
+Explain how a credit score is calculated in general terms.
+Give me four tips for writing clearer emails.
+Explain what recursion is with a small example.
+Write a regex that matches an email address.
+Explain how solar panels generate electricity.
+Explain the greenhouse effect in simple terms.
+Write a short bio for a freelance graphic designer's website.
+Design a caching strategy for a read-heavy news website, covering cache layers, invalidation, and the trade-offs between freshness and load.
+Prove that there are infinitely many prime numbers and explain each step of the argument.
+Write a Python class for a bank account with deposits, withdrawals and overdraft protection, then explain how you would test it and handle concurrency.
+Compare PostgreSQL and MongoDB for an analytics workload, evaluate query patterns, scaling and cost, and recommend one with justification.
+First explain what technical debt is, then analyze how it accumulates in a fast-growing startup, and finally propose a plan to reduce it without stopping feature work.
+Solve the system of equations 2x + 3y = 13 and 4x - y = 5, show every step, and verify the solution.
+Analyze the trade-offs of using serverless functions versus containers for a video processing pipeline with unpredictable load.
+Outline a step-by-step incident response plan for a data breach at a mid-sized healthcare company, including legal notification requirements and communication.
+Implement binary search in C, explain why it runs in O(log n), and describe common off-by-one mistakes.
+Evaluate whether a small online store should build its own recommendation engine or buy one, considering cost, data volume, expertise and time to market.

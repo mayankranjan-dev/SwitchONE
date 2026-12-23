@@ -1,0 +1,198 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "switchone"
+version = "1.1.0"
+description = "SwitchOne: a cost-aware LLM router with a local complexity classifier and a spend dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "SwitchOne contributors" }]
+keywords = ["llm", "router", "cost-optimisation", "fastapi", "scikit-learn"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Typing :: Typed",
+]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pydantic>=2.7",
+    "httpx>=0.27",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "joblib>=1.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-cov>=5.0",
+    "coverage>=7.5",
+    "ruff>=0.6",
+    "mypy>=1.10",
+    "pre-commit>=3.7",
+]
+
+[project.urls]
+Homepage = "https://github.com/switchone/switchone"
+Documentation = "https://github.com/switchone/switchone#readme"
+Source = "https://github.com/switchone/switchone"
+Issues = "https://github.com/switchone/switchone/issues"
+
+# Discovery (namespaces on) also picks up app/static/* as data-only packages, which
+# setuptools requires for the package-data below to ship without warnings.
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["static/*", "static/css/*", "static/js/*", "static/js/views/*"]
+
+# ----------------------------------------------------------------------- pytest
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q --strict-markers --strict-config"
+filterwarnings = [
+    "error",
+    "ignore::DeprecationWarning",
+    # Starlette's TestClient suggests a different HTTP client package; the pinned httpx works fine.
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
+markers = [
+    "slow: tests that take more than a second (deselect with '-m \"not slow\"')",
+]
+
+# --------------------------------------------------------------------- coverage
+
+[tool.coverage.run]
+source = ["app"]
+branch = true
+omit = [
+    "app/providers/simulated_answers.py",  # a large table of static demo text, no logic
+]
+
+[tool.coverage.report]
+precision = 1
+show_missing = true
+skip_covered = false
+fail_under = 80
+exclude_also = [
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+    "\\.\\.\\.$",
+    "if __name__ == .__main__.:",
+]
+
+# ------------------------------------------------------------------------- ruff
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".venv", "venv", "models", "data"]
+
+[tool.ruff.lint]
+select = [
+    "F",    # pyflakes
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "I",    # isort
+    "N",    # pep8-naming
+    "UP",   # pyupgrade
+    "B",    # flake8-bugbear
+    "A",    # flake8-builtins
+    "C4",   # flake8-comprehensions
+    "DTZ",  # flake8-datetimez
+    "T20",  # flake8-print
+    "SIM",  # flake8-simplify
+    "RET",  # flake8-return
+    "PTH",  # flake8-use-pathlib
+    "RUF",  # ruff-specific
+    "S",    # flake8-bandit
+    "BLE",  # flake8-blind-except
+    "ASYNC",# flake8-async
+    "LOG",  # flake8-logging
+    "G",    # flake8-logging-format
+    "PIE",  # flake8-pie
+    "TID",  # flake8-tidy-imports
+    "ARG",  # flake8-unused-arguments
+    "PERF", # perflint
+]
+ignore = [
+    "S101",    # assert is fine in tests and for module-level invariants
+    "SIM108",  # ternary is not always clearer than if/else
+    "RET504",  # a named result before return often documents intent
+    "PERF203", # try/except in a loop is deliberate in the provider fallback path
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = [
+    "S105",   # hard-coded test tokens
+    "S106",
+    "S311",   # random in test data generation
+    "ARG001", # pytest fixtures are passed but not always referenced
+    "ARG002",
+    "ARG005", # stub lambdas deliberately ignore their arguments
+    "E402",   # conftest sets env vars before importing app
+    "N806",
+]
+"scripts/**" = ["T20"]  # the training/eval scripts are CLIs and print by design
+# `X` is the conventional name for a feature matrix in scikit-learn code.
+"app/classifier/model.py" = ["N806"]
+"scripts/train_classifier.py" = ["N806"]
+# A static table of demo answer prose, not code: long string literals are expected.
+"app/providers/simulated_answers.py" = ["E501"]
+
+[tool.ruff.lint.flake8-bugbear]
+# FastAPI's dependency-injection markers are designed to be called in argument defaults.
+extend-immutable-calls = [
+    "fastapi.Body",
+    "fastapi.Depends",
+    "fastapi.Header",
+    "fastapi.Path",
+    "fastapi.Query",
+]
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+
+# ------------------------------------------------------------------------- mypy
+
+[tool.mypy]
+python_version = "3.11"
+files = ["app", "scripts"]
+plugins = ["pydantic.mypy"]
+strict = false
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+warn_unreachable = true
+no_implicit_optional = true
+check_untyped_defs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+extra_checks = true
+pretty = true
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "joblib.*", "numpy.*"]
+ignore_missing_imports = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true

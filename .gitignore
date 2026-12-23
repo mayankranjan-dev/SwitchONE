@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Coverage and build artefacts
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local data and secrets
+*.db
+*.db-wal
+*.db-shm
+.env
+
+# Generated model (trained by run.bat / run.sh / Docker build)
+models/*.joblib
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

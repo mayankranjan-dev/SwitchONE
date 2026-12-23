@@ -1,0 +1,23 @@
+# Render Blueprint for SwitchOne.
+# On Render only the simulated provider and (with a key) Gemini can work.
+# There is no Ollama server on Render hosts; the Providers page explains this.
+# The free plan has no persistent disk, so the SQLite log and settings reset on redeploy.
+services:
+  - type: web
+    name: switchone
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: SWITCHONE_HOST
+        value: 0.0.0.0
+      - key: SWITCHONE_DB_PATH
+        value: /app/var/switchone.db
+      - key: SWITCHONE_SEED_ON_START
+        value: "1"
+      # Protects PUT /settings on a public URL. Find the generated value in the
+      # Render dashboard (Environment tab) and enter it on the Settings page.
+      - key: SWITCHONE_ADMIN_TOKEN
+        generateValue: true

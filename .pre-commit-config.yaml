@@ -1,0 +1,52 @@
+# Install once with:  pre-commit install && pre-commit install --hook-type pre-push
+# Run over everything: pre-commit run --all-files
+#
+# ruff-format is deliberately not enforced: the codebase uses a deliberate compact
+# style that the formatter would rewrite wholesale. `ruff check` still runs and
+# catches real defects.
+default_language_version:
+  python: python3
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ["--maxkb=1024"]
+        exclude: ^assets/project-demo\.gif$  # the README demo GIF may be a few MB
+      - id: check-case-conflict
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-toml
+      - id: check-yaml
+      - id: detect-private-key
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+      - id: trailing-whitespace
+        args: ["--markdown-linebreak-ext=md"]  # two trailing spaces are a Markdown line break
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.9
+    hooks:
+      - id: ruff
+        args: ["--fix", "--exit-non-zero-on-fix"]
+
+  # mypy and pytest run from the project virtualenv so they see the real
+  # dependencies (scikit-learn, fastapi) rather than an isolated hook env.
+  - repo: local
+    hooks:
+      - id: mypy
+        name: mypy
+        entry: python -m mypy
+        language: system
+        pass_filenames: false
+        types: [python]
+
+      - id: pytest
+        name: pytest
+        entry: python -m pytest
+        language: system
+        pass_filenames: false
+        types: [python]
+        stages: [pre-push]
