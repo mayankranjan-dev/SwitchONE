@@ -1,3 +1,0 @@
-# Keep shell scripts LF so run.sh works on macOS/Linux after a clone from Windows.
-*.sh text eol=lf
-*.bat text eol=crlf
