@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">SwitchONE</title>
+  <desc id="desc">SwitchONE cost-aware LLM routing project banner with a prompt branching to three model tiers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#182d42"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54d6c8"/>
+      <stop offset="1" stop-color="#74a7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="26" fill="url(#bg)"/>
+  <circle cx="1060" cy="-10" r="205" fill="#234b62" opacity=".22"/>
+  <circle cx="1120" cy="280" r="170" fill="#3a67a5" opacity=".16"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="72" y="118" fill="#ffffff" font-size="66" font-weight="750" letter-spacing="-2">SwitchONE</text>
+    <text x="76" y="164" fill="#c6d4e4" font-size="25">Cost-aware LLM routing</text>
+    <text x="76" y="215" fill="#88a2bb" font-size="17">Classify locally. Route intelligently. Track every request.</text>
+  </g>
+  <g transform="translate(700 74)" stroke="url(#accent)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="70" width="142" height="72" rx="16" fill="#1e3e56" stroke="#66d7cc"/>
+    <path d="M28 94h86M28 112h62" stroke="#b9eced" stroke-width="5"/>
+    <path d="M142 106h68M210 106v-57h47M210 106v57h47M210 106h47"/>
+    <rect x="257" y="20" width="145" height="58" rx="14" fill="#1d3d50"/>
+    <rect x="257" y="77" width="145" height="58" rx="14" fill="#243d5d"/>
+    <rect x="257" y="134" width="145" height="58" rx="14" fill="#38405f"/>
+    <path d="M402 49h40M402 106h40M402 163h40" opacity=".65"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="650">
+    <text x="723" y="116" fill="#e9ffff">Prompt</text>
+    <text x="976" y="112" fill="#9de9dc">Simple · Local</text>
+    <text x="976" y="169" fill="#a8c5ff">Medium · Cloud</text>
+    <text x="976" y="226" fill="#d4c4ff">Complex · Premium</text>
+  </g>
+  <g fill="#7edbd1">
+    <circle cx="945" cy="123" r="4"/><circle cx="945" cy="180" r="4"/><circle cx="945" cy="237" r="4"/>
+  </g>
+</svg>

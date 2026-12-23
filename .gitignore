@@ -30,3 +30,7 @@ models/*.joblib
 .idea/
 .DS_Store
 Thumbs.db
+
+# Private planning and agent-only project notes
+.kiro/
+PROJECT_COMPLETE_CONTEXT.md
